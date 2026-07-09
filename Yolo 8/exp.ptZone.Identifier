@@ -1,0 +1,4 @@
+[ZoneTransfer]
+ZoneId=3
+ReferrerUrl=https://platform.ultralytics.com/
+HostUrl=https://storage.googleapis.com/alpha-ultralytics-us/users/user_3EmOYDwuLx1RaQ85y9O6QEQVaPv/models/6a249fc054f20d92d0883fa1/best.pt?X-Goog-Algorithm=GOOG4-HMAC-SHA256&X-Goog-Credential=GOOG1EVYATYKKOGSZSQSTG4P6ISYXQTE4HWDCBAWNAEWGN34SPK6JC6CK22HP%2F20260606%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20260606T223621Z&X-Goog-Expires=3600&X-Goog-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3D%22exp.pt%22&X-Goog-Signature=e884e1333610dfb843deaaa1b5665faa3a2109dce096a16f61ee09160b8fe857
